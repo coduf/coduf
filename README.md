@@ -1,3 +1,5 @@
+<img src="banner.png" width="100%" alt="Coduf. The agent works in your project folder. You decide what it may do.">
+
 # Coduf
 
 Coduf is a Windows desktop app where an AI agent works inside a project folder on your computer. You describe a change. The agent reads the code, edits files and runs your tests, and you decide what it may do on its own. An Android app goes with it.
@@ -10,9 +12,9 @@ New accounts get 10 free prompts. Paid plans start at $5 a month.
 
 ## Windows desktop app
 
-<img src="review-panel.png" width="460" alt="The Review panel with one changed file, its old and new line, and a button to roll the change back">
-
 ### Work with the agent
+
+<img src="plan-approve.png" width="520" alt="A finished plan named Contact form with a Reject button and an Approve button">
 
 - **Agent** starts on your request right away.
 - **Plan** writes the steps first and changes no files until you approve.
@@ -24,11 +26,15 @@ New accounts get 10 free prompts. Paid plans start at $5 a month.
 
 ### Stay in control
 
+<img src="permission.png" width="680" alt="A question before a file edit, with the old and new line and buttons for Deny, Allow for this chat and Allow once">
+
 - **Ask every time** stops before each file change and each command.
 - **Accept edits** lets file changes through. Commands still ask.
 - **Auto** stops for nothing. Keep it for work you can restore.
 - See each file change as a diff in the Review panel and roll one back.
 - A rollback restores files. It cannot undo what a command already did.
+
+<img src="review-panel.png" width="460" alt="The Review panel with one changed file, its old and new line, and a button to roll the change back">
 
 ### Projects
 
@@ -41,12 +47,14 @@ New accounts get 10 free prompts. Paid plans start at $5 a month.
 
 ### Larger and repeating jobs
 
-![A saved task named Morning summary that runs daily at 09:00 and asks before acting](scheduled-task.png)
+<img src="subagents.png" width="560" alt="A main agent with two helpers, one finished checking links and one still checking forms">
 
 - **Subagents** take parts of a job and work side by side. You see each one and can stop it.
 - Write your own subagents, or start from a template: explorer, code reviewer, test runner, fixer, UI designer.
 - **Scheduled tasks** run hourly, daily, weekly or on the days you choose while Coduf is open, and keep a run history.
 - **Linked sessions** let conversations work together.
+
+![A saved task named Morning summary that runs daily at 09:00 and asks before acting](scheduled-task.png)
 
 ### Tools
 
