@@ -8,7 +8,7 @@ New accounts get 10 free prompts. Paid plans start at $5 a month. The installer 
 
 ## See each change before you keep it
 
-![The Review panel with one changed file, its old and new line, and a button to roll the change back](review-panel.png)
+<img src="review-panel.png" width="460" alt="The Review panel with one changed file, its old and new line, and a button to roll the change back">
 
 Every file change appears as a diff, and you can roll one back from the Review panel. A rollback restores files. It cannot undo what a command already did, which is why commands can ask first.
 
